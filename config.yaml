@@ -1,0 +1,8 @@
+data_dir: "./data/chinese"
+csv_dir: "./data/DAMO_NLP/BQ_Corpus"
+train_file: "train.csv"
+cv_file: "dev.csv"
+test_file: "test.csv"
+vocab_file: "./data/vocab.yml"
+valid_file: "botprofile.yml"
+save_model: "./checkpoints/model.pt"
