@@ -45,7 +45,7 @@ def build_model(vocab: Vocab, cfg: dict, device: torch.device):
     emb_dim = cfg.get("emb_dim", 256)
     enc_hidden = cfg.get("enc_hidden", 256)
     dec_hidden = cfg.get("dec_hidden", 256)
-    num_layers = cfg.get("num_layers", 1)
+    num_layers = cfg.get("num_layers", 3)
     dropout = cfg.get("dropout", 0.1)
     bidir = cfg.get("bidirectional", True)
     merge_bi = cfg.get("merge_bi", "concat")

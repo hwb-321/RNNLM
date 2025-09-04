@@ -1,5 +1,6 @@
 ### 语料库
-语料库：https://github.com/gunthercox/chatterbot-corpus
+https://github.com/gunthercox/chatterbot-corpus
+https://www.modelscope.cn/datasets/DAMO_NLP/BQ_Corpus
 
 ### 模型结构
 字级建模（不分词，直接用汉字作为基本单元）
